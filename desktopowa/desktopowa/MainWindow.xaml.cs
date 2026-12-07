@@ -33,7 +33,7 @@ namespace desktopowa
         public MainWindow()
         {
             InitializeComponent();
-            Title = "MojeDźwięki, Wykonał: 00000000000"; // wpisz swój PESEL
+            Title = "MojeDźwięki, Wykonała: Julia"; 
             WczytajObrazy();
             WczytajDane();
             OdswiezWidok();
