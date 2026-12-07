@@ -1,7 +1,7 @@
 ﻿<Window x:Class="desktopowa.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="MojeDźwięki, Wykonał: 00000000000"
+        Title="MojeDźwięki, Wykonał: Julia"
         Height="380"
         Width="960"
         Background="#2E8B57"
